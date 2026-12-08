@@ -98,3 +98,6 @@ Just play pretend with your friends.
 I don't know what Mark is doing now; we lost touch when I went to another school. But wherever he is, I hope he still has the joy I remember from that day, as his face shone with excitement at our shared game of pretend.
 
 The same look that I love to see on the faces of the friends I play pretend with now.
+
+
+If you enjoyed this post, please subscribe via [RSS](/index.xml)
